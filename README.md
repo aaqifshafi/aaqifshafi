@@ -14,7 +14,7 @@
 
 I'm a dedicated Software Engineer with a passion for creating efficient, scalable, and user-friendly applications. My expertise spans both front-end and back-end technologies, and I'm always eager to expand my skill set.
 
-- 🔭 Currently developing: [People of Bengaluru](https://peopleofbengaluru.com) [Gistr](https://gistr.so/)
+- 🔭 Currently developing: [People of Bengaluru](https://peopleofbengaluru.com), Ex  @[Gistr](https://gistr.so/)
 - 🌱 Learning: Exploring Rust
 - 💬 Open to discussions on: Web3 technologies and AI
 
